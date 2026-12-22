@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**quenuma/quenuma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This portfolio showcases hands-on projects designed to simulate real-world enterprise environments across Identity and Access Management (IAM).
 
-Here are some ideas to get you started:
+Each project reflects practical workflows, technical implementations, and security assessments aligned with enterprise security requirements and industry best practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Key areas of focus include:
+
+- Identity lifecycle management and automation
+
+- Role-Based Access Control (RBAC)
+
+- Identity Governance and Administration (IGA)
+
+- Privileged Access Management (PAM)
+
+- Active Directory, Microsoft Entra ID, and Okta
+
+- Authentication and authorization
+
+- Access provisioning and deprovisioning
+
+- Access reviews and security monitoring
+
+The objective of this portfolio is to demonstrate the practical application of technical security solutions, identity governance, risk management, and compliance controls across on-premises, cloud, and hybrid environments.
+
+Each project incorporates relevant technical documentation, system configurations, automation scripts, troubleshooting, testing, validation, and supporting evidence.
+
+The portfolio emphasizes a security-first approach to designing, implementing, managing, and assessing enterprise security solutions while maintaining alignment with organizational objectives, regulatory requirements, and industry standards.
