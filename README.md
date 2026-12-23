@@ -5,8 +5,6 @@
 IT Systems & IAM Analyst
 </h3>
 
-<hr>
-
 <h2>Portfolio Overview</h2>
 
 
