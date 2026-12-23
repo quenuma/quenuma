@@ -1,8 +1,16 @@
 
 <h1 align="center">ARIANE Q</h1>
+
+<hr>
+
 <h3 align="center">
 IT Systems & IAM Analyst
 </h3>
+
+<hr>
+
+<h2>Portfolio Overview</h2>
+
 
 
 
