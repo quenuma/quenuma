@@ -1,4 +1,11 @@
 
+<h1 align="center">ARIANE Q</h1>
+<h3 align="center">
+IT Systems & IAM Analyst
+</h3>
+
+
+
 This portfolio showcases hands-on projects designed to simulate real-world enterprise environments across Identity and Access Management (IAM).
 
 Each project reflects practical workflows, technical implementations, and security assessments aligned with enterprise security requirements and industry best practices.
