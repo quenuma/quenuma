@@ -2,13 +2,13 @@
 <h1 align="center">ARIANE Q</h1>
 
 <h3 align="center">
-IT Systems & IAM Analyst
+IT Systems &amp; IAM Analyst
 </h3>
+
 <hr>
 
 
-
-<h3>Portfolio Overview<h3>
+<h3>Portfolio Overview</h3>
 
 This portfolio showcases hands-on projects designed to simulate real-world enterprise environments across Identity and Access Management (IAM).
 
