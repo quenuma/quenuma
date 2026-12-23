@@ -32,7 +32,8 @@ Key areas of focus include:
 
 - Access reviews and security monitoring
 
-The objective of this portfolio is to demonstrate the practical application of technical security solutions, identity governance, risk management, and compliance controls across on-premises, cloud, and hybrid environments.
+
+The objective of this portfolio is to demonstrate the practical application of Identity and Access Management (IAM) solutions, including identity lifecycle management, access governance, authentication, authorization, and automation across on-premises, cloud, and hybrid environments.
 
 Each project incorporates relevant technical documentation, system configurations, automation scripts, troubleshooting, testing, validation, and supporting evidence.
 
